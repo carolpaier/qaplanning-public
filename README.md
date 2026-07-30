@@ -2,6 +2,7 @@
 > Plataforma de Inteligência Artificial para análise de requisitos, planejamento de testes e apoio à qualidade de software.
 O **QAPlanning** é uma plataforma desenvolvida para apoiar profissionais de tecnologia, como QAs, Desenvolvedores, Product Owners e Analistas de Negócios durante as etapas de refinamento e planejamento de software.
 A partir de histórias de usuário, critérios de aceite ou descrições funcionais, a plataforma auxilia na geração de análises estruturadas, cenários de teste, identificação de riscos e validações de acessibilidade, contribuindo para um processo de desenvolvimento mais consistente.
+
 **Acesse a plataforma:** https://www.qaplanning.ia.br/
 ## Objetivo
 O QAPlanning busca reduzir a distância entre requisitos de negócio e qualidade de software, automatizando parte do trabalho de análise e planejamento para que as equipes possam dedicar mais tempo às decisões estratégicas e à construção de produtos de qualidade.
