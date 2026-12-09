@@ -24,6 +24,7 @@ O QAPlanning busca reduzir a distância entre requisitos de negócio e qualidade
 - Exportação do relatório de refinamento.
 - Histórico de análises salvo apenas no navegador, com as 50 análises mais recentes.
 - **Modo Mock**, para conhecer a plataforma sem precisar de uma chave de API.
+- Interface disponível em português e inglês.
 - Processamento seguro utilizando o modelo **Bring Your Own Key (BYOK)**.
 
 ## Tecnologias
