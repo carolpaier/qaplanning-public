@@ -19,7 +19,12 @@ O QAPlanning busca reduzir a distância entre requisitos de negócio e qualidade
 - Identificação de riscos técnicos e pontos de atenção.
 - Sugestões de validações de acessibilidade digital.
 - Apoio ao refinamento de requisitos.
-- Integração com modelos de Inteligência Artificial.
+- Integração com modelos de Inteligência Artificial (Anthropic Claude e Google Gemini).
+- Modularização por demanda: escolha quais análises executar (escopo essencial, riscos, cenários de teste e acessibilidade digital) e evite desperdício de tokens.
+- Exportação do relatório de refinamento.
+- Histórico de análises salvo apenas no navegador, com as 50 análises mais recentes.
+- **Modo Mock**, para conhecer a plataforma sem precisar de uma chave de API.
+- Interface disponível em português e inglês.
 - Processamento seguro utilizando o modelo **Bring Your Own Key (BYOK)**.
 
 ## Tecnologias
@@ -43,15 +48,15 @@ O QAPlanning é construído sobre uma stack moderna baseada em JavaScript e Type
 ### Modelos de Inteligência Artificial
 
 - **Google (Gemini 2.5 Flash e Pro)** — Disponível.
-- **Anthropic (Claude)** — Em homologação.
+- **Anthropic (Claude)** — Disponível.
 - **OpenAI (GPT)** — Em homologação.
 
 ### Arquitetura e Privacidade
 
 O QAPlanning utiliza uma arquitetura pensada para minimizar o armazenamento de dados e preservar a privacidade dos usuários.
 
-- **Bring Your Own Key (BYOK)** — O usuário utiliza sua própria chave de API, sem armazenamento das credenciais pela plataforma.
-- **Local Storage e Session Storage** — Utilizados para manter configurações e dados localmente no navegador.
+- **Bring Your Own Key (BYOK)** — O usuário utiliza sua própria chave de API, sem armazenamento das credenciais pela plataforma. As chaves ficam criptografadas no navegador.
+- **Local Storage e Session Storage** — Utilizados para manter configurações e o histórico de análises localmente no navegador, sem envio ao servidor.
 - **Client-Side Anonymization** — Higienização de informações sensíveis realizada no navegador antes do envio de requisições, utilizando expressões regulares (Regex).
 
 ## Status do projeto
